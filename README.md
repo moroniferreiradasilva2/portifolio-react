@@ -1,2 +1,2 @@
-# portif-lio-react
-Portifólio profissional em react paginas e componentes reutilizáveis, eploi 
+# portifolio-react
+Portifólio profissional em react paginas e componentes reutilizáveis, deploi 
